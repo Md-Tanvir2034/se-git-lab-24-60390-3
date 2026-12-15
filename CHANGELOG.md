@@ -1,4 +1,6 @@
-\## T-01: Secure Counsellor Login
 
-\- Added T-01 feature documentation.
+
+\## T-02: Counsellor Licence Verification
+
+\- Added T-02 feature documentation.
 
