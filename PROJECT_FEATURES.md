@@ -1,8 +1,8 @@
-\## T-01: Secure Counsellor Login
+\## T-02: Counsellor Licence Verification
 
-\- Secure counsellor login.
 
-\- Valid login opens counsellor dashboard.
 
-\- Account locks for 15 minutes after 5 failed attempts.
+\- Counsellor account remains inactive until admin approval.
+
+\- Verified badge appears only after approval.
 
