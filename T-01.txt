@@ -1,0 +1,11 @@
+Card ID: T-01
+Feature: Secure Counsellor Login
+
+User Story:
+As a counsellor,
+I want to log in to a secure counsellor account,
+So that only I can access my clients and schedule.
+
+Acceptance Criteria:
+1. Valid login opens counsellor dashboard.
+2. Account locks for 15 minutes after 5 failed attempts.
