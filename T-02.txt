@@ -1,0 +1,15 @@
+
+Card ID: T-02
+
+Feature: Counsellor Licence Verification
+
+User Story:
+
+As a counsellor,
+I want to have my licence verified and show a "Verified" badge,
+So that students can trust me as a qualified professional.
+
+Acceptance Criteria:
+
+1. Account stays inactive until admin approval.
+2. Badge appears only after approval.
